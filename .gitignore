@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+*.egg-info/
+# Base locale de l'agent (données bancaires) : jamais dans le dépôt
+*.sqlite3
+*.sqlite3-*
+*.pem
