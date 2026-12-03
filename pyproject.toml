@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-comptable"
+version = "0.1.0"
+description = "Agent comptable : comptes de La Banque Postale en lecture seule (Enable Banking, AIS) et suivi du budget"
+requires-python = ">=3.9"
+# Bibliothèque standard uniquement : la signature RS256 du JWT d'Enable Banking est faite en Python pur
+# (agent_comptable/signature.py), pour n'ajouter aucune dépendance à l'agent chef.
+dependencies = []
+
+[tool.setuptools]
+packages = ["agent_comptable"]
